@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 80,
-  "versionName": "2.74.4",
+  "versionCode": 81,
+  "versionName": "2.74.5",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.4/BOX-DRIVE-2.74.4.apk",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.5/BOX-DRIVE-2.74.5.apk",
   "apkSizeBytes": 115267203,
-  "sha256": "ebfc9d6e97f82055d6799f958ebebdf350c7b3d79e7caf9665351e08917c6228",
+  "sha256": "5828bc1c13fcf2bdeee982d6176bcf47a9c13fae04c687c8c86fce309a72fe1a",
   "mandatory": false,
-  "releaseNotes": "Новая анимированная заставка BOX DRIVE при запуске лаунчера. Устанавливайте обновление на стоянке."
+  "releaseNotes": "Устранено двоение логотипа BOX DRIVE при запуске. Заставка плавно переходит к анимации. Устанавливайте обновление на стоянке."
 }

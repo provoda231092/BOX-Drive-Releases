@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 77,
-  "versionName": "2.74.1",
+  "versionCode": 78,
+  "versionName": "2.74.2",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.1/BOX-DRIVE-2.74.1.apk",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.2/BOX-DRIVE-2.74.2.apk",
   "apkSizeBytes": 114416451,
-  "sha256": "344f25fd909749c0f130557b05038e12523a9d3afb70495a69e63196e6e3921c",
+  "sha256": "b40b781636ff0aaea2f98cfc4448bf335a872df00183a89869017b6564eeb886",
   "mandatory": false,
-  "releaseNotes": "Подготовлен первый выпуск для обновления через шторку BOX DRIVE. Функции и оформление без изменений. Устанавливайте на стоянке."
+  "releaseNotes": "BOX DRIVE открывает главный экран после обновления на включённой и разблокированной магнитоле. Разрешите установку из BOX DRIVE один раз и оставьте переключатель включённым. Установку каждой версии подтверждайте на стоянке."
 }

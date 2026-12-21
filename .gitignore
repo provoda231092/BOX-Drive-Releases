@@ -1,0 +1,10 @@
+# Never commit sensitive keys, secrets or local APK builds
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.env
+local.properties
+*.apk

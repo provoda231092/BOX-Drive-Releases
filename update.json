@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 79,
-  "versionName": "2.74.3",
+  "versionCode": 80,
+  "versionName": "2.74.4",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.3/BOX-DRIVE-2.74.3.apk",
-  "apkSizeBytes": 114416451,
-  "sha256": "65cc59c7cc8f02741cd297ccc31ad7227fe307d9188650e2e5ef1eb09a4ab503",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.4/BOX-DRIVE-2.74.4.apk",
+  "apkSizeBytes": 115267203,
+  "sha256": "ebfc9d6e97f82055d6799f958ebebdf350c7b3d79e7caf9665351e08917c6228",
   "mandatory": false,
-  "releaseNotes": "Ускорен возврат к рабочему столу. Начиная с 2.74.3 BOX DRIVE открывает установщик отдельно, чтобы при следующих обновлениях за ним не появлялись другие приложения. Устанавливайте на стоянке."
+  "releaseNotes": "Новая анимированная заставка BOX DRIVE при запуске лаунчера. Устанавливайте обновление на стоянке."
 }

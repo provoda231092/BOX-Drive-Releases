@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "packageName": "REPLACE_WITH_REAL_ANDROID_APPLICATION_ID",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "minSdk": 27,
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v1.0.0/BOX-Drive-1.0.0.apk",
+  "apkSizeBytes": 0,
+  "sha256": "REPLACE_WITH_REAL_FILE_SHA256",
+  "mandatory": false,
+  "releaseNotes": "Пример: первый стабильный релиз"
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "packageName": "ru.box.drive",
+  "versionCode": 77,
+  "versionName": "2.74.1",
+  "minSdk": 27,
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.1/BOX-DRIVE-2.74.1.apk",
+  "apkSizeBytes": 114416451,
+  "sha256": "344f25fd909749c0f130557b05038e12523a9d3afb70495a69e63196e6e3921c",
+  "mandatory": false,
+  "releaseNotes": "Подготовлен первый выпуск для обновления через шторку BOX DRIVE. Функции и оформление без изменений. Устанавливайте на стоянке."
+}

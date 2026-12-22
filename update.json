@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 81,
-  "versionName": "2.74.5",
+  "versionCode": 82,
+  "versionName": "2.74.6",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.5/BOX-DRIVE-2.74.5.apk",
-  "apkSizeBytes": 115267203,
-  "sha256": "5828bc1c13fcf2bdeee982d6176bcf47a9c13fae04c687c8c86fce309a72fe1a",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.6/BOX-DRIVE-2.74.6.apk",
+  "apkSizeBytes": 115273747,
+  "sha256": "fe8a5df36a5cd74365c7fd7575f4070113018487819dbdaf25bdba255ae7213d",
   "mandatory": false,
-  "releaseNotes": "Устранено двоение логотипа BOX DRIVE при запуске. Заставка плавно переходит к анимации. Устанавливайте обновление на стоянке."
+  "releaseNotes": "При первом запуске прочитайте и примите пользовательское соглашение. В разделе «О лаунчере» можно полностью выйти из BOX DRIVE и вернуться к штатному экрану. На экране активации добавлена кнопка «Выйти и удалить» с подтверждением Android. Устанавливайте обновление на стоянке."
 }

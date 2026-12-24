@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 82,
-  "versionName": "2.74.6",
+  "versionCode": 83,
+  "versionName": "2.74.7",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.6/BOX-DRIVE-2.74.6.apk",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.7/BOX-DRIVE-2.74.7.apk",
   "apkSizeBytes": 115273747,
-  "sha256": "fe8a5df36a5cd74365c7fd7575f4070113018487819dbdaf25bdba255ae7213d",
+  "sha256": "7791e8165fcc8d0771d7babe85b6654779103495c5dbf168630e85ae8c33c4b9",
   "mandatory": false,
-  "releaseNotes": "При первом запуске прочитайте и примите пользовательское соглашение. В разделе «О лаунчере» можно полностью выйти из BOX DRIVE и вернуться к штатному экрану. На экране активации добавлена кнопка «Выйти и удалить» с подтверждением Android. Устанавливайте обновление на стоянке."
+  "releaseNotes": "В разделе «Авто → Настройки лаунчера → Панели и доступы» можно проверить связь с климатом, сиденьями и светом без изменения настроек автомобиля. Добавлена настройка доступных разрешений Android с экрана магнитолы. Для полной замены штатных панелей в других приложениях по-прежнему требуется системное разрешение. Устанавливайте обновление на стоянке."
 }

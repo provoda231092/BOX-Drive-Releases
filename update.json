@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 84,
-  "versionName": "2.74.8",
+  "versionCode": 85,
+  "versionName": "2.74.9",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.8/BOX-DRIVE-2.74.8.apk",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.9/BOX-DRIVE-2.74.9.apk",
   "apkSizeBytes": 115290131,
-  "sha256": "d726451ff56364891177997224aa27d06df6b0c034180b5511b377d04bfec68b",
+  "sha256": "c1d5c6d6cc96806453fc763742dc57032f01f2abcef8d3301ad27eed61739b62",
   "mandatory": false,
-  "releaseNotes": "В разделе «Авто → Настройки лаунчера → Панели и доступы» при ошибке связи с автомобилем теперь видны этап отказа, версия CanBusService и требуемое разрешение, если эти сведения доступны. Проверка только считывает данные. Обновление не снимает ограничений штатной службы. Устанавливайте на стоянке."
+  "releaseNotes": "В разделе «Авто → Настройки лаунчера → Панели и доступы» появилась кнопка «Сохранить заводские APK на USB». BOX DRIVE сохраняет доступные штатные APK и технический отчёт в ZIP на флешке, затем проверяет архив. Подключение по ADB не требуется. Устанавливайте обновление и выполняйте выгрузку на стоянке."
 }

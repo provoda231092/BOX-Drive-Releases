@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 85,
-  "versionName": "2.74.9",
+  "versionCode": 86,
+  "versionName": "2.74.10",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.9/BOX-DRIVE-2.74.9.apk",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.10/BOX-DRIVE-2.74.10.apk",
   "apkSizeBytes": 115290131,
-  "sha256": "c1d5c6d6cc96806453fc763742dc57032f01f2abcef8d3301ad27eed61739b62",
+  "sha256": "14a4390c415bfc8758a9ad99d7efbfbafa4c00c78d56f35f65610c03421112f7",
   "mandatory": false,
-  "releaseNotes": "В разделе «Авто → Настройки лаунчера → Панели и доступы» появилась кнопка «Сохранить заводские APK на USB». BOX DRIVE сохраняет доступные штатные APK и технический отчёт в ZIP на флешке, затем проверяет архив. Подключение по ADB не требуется. Устанавливайте обновление и выполняйте выгрузку на стоянке."
+  "releaseNotes": "Откройте «Авто → Настройки лаунчера → Панели и доступы → Проверить штатные интерфейсы». BOX DRIVE покажет сведения Android о службах, штатных экранах и поддержке Android Car. Команды автомобилю при проверке не отправляются. Результаты всех вкладок можно сохранить кнопкой «Отчёт на USB» в одном TXT без APK. Устанавливайте обновление на стоянке."
 }

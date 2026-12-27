@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 90,
-  "versionName": "2.74.14",
+  "versionCode": 91,
+  "versionName": "2.74.15",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.14/BOX-DRIVE-2.74.14.apk",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.15/BOX-DRIVE-2.74.15.apk",
   "apkSizeBytes": 115678593,
-  "sha256": "c4ed9a2b4de4b1e976294a664f1f79d3b364b4f7ca608c220b6c91f41128d428",
+  "sha256": "f03bf56bcc97f6959b8bb5d42ca90664e111dad821462fa00af946740fdf2620",
   "mandatory": false,
-  "releaseNotes": "Голосовой ассистент «Бокс». Простые команды работают локально. Для облачного диалога в настройках ассистента нажмите «Подключить», введите индивидуальный одноразовый код и выключите режим «Без интернета». В облако передаются распознанный текст и контекст диалога. Устанавливайте на стоящем автомобиле."
+  "releaseNotes": "Обновлено защищённое подключение ассистента «Бокс» на Android 8.1. При неудачной регистрации в окне ввода кода теперь отображаются подробности ошибки. Устанавливайте на стоящем автомобиле."
 }

@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 86,
-  "versionName": "2.74.10",
+  "versionCode": 90,
+  "versionName": "2.74.14",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.10/BOX-DRIVE-2.74.10.apk",
-  "apkSizeBytes": 115290131,
-  "sha256": "14a4390c415bfc8758a9ad99d7efbfbafa4c00c78d56f35f65610c03421112f7",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.14/BOX-DRIVE-2.74.14.apk",
+  "apkSizeBytes": 115678593,
+  "sha256": "c4ed9a2b4de4b1e976294a664f1f79d3b364b4f7ca608c220b6c91f41128d428",
   "mandatory": false,
-  "releaseNotes": "Откройте «Авто → Настройки лаунчера → Панели и доступы → Проверить штатные интерфейсы». BOX DRIVE покажет сведения Android о службах, штатных экранах и поддержке Android Car. Команды автомобилю при проверке не отправляются. Результаты всех вкладок можно сохранить кнопкой «Отчёт на USB» в одном TXT без APK. Устанавливайте обновление на стоянке."
+  "releaseNotes": "Голосовой ассистент «Бокс». Простые команды работают локально. Для облачного диалога в настройках ассистента нажмите «Подключить», введите индивидуальный одноразовый код и выключите режим «Без интернета». В облако передаются распознанный текст и контекст диалога. Устанавливайте на стоящем автомобиле."
 }

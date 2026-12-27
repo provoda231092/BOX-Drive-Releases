@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 91,
-  "versionName": "2.74.15",
+  "versionCode": 94,
+  "versionName": "2.74.18",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.15/BOX-DRIVE-2.74.15.apk",
-  "apkSizeBytes": 115678593,
-  "sha256": "f03bf56bcc97f6959b8bb5d42ca90664e111dad821462fa00af946740fdf2620",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.18/BOX-DRIVE-2.74.18.apk",
+  "apkSizeBytes": 115774989,
+  "sha256": "a2b082e87b0a281d6982a2465b86926e6c290efdd0bc518dffd53266a2fe95fd",
   "mandatory": false,
-  "releaseNotes": "Обновлено защищённое подключение ассистента «Бокс» на Android 8.1. При неудачной регистрации в окне ввода кода теперь отображаются подробности ошибки. Устанавливайте на стоящем автомобиле."
+  "releaseNotes": "Карта на главном экране теперь отображается сверху. Фон музыкальной карточки следует теме лаунчера. Нажмите на обложку или название трека USB, чтобы открыть очередь. Если файл или телефон передаёт обложку, она заменяет эквалайзер. Включены изменения 2.74.16 и 2.74.17, в том числе новые подсказки навигации и переключение источников кнопкой MODE. Работа MODE на руле ещё требует проверки. Обновляйте на стоящем автомобиле."
 }

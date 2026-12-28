@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 96,
-  "versionName": "2.74.20",
+  "versionCode": 97,
+  "versionName": "2.74.21",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.20/BOX-DRIVE-2.74.20.apk",
-  "apkSizeBytes": 123070241,
-  "sha256": "7fa938898a294b5988bc7a4653c022f56fc0f10ea757000dfa1ee94f6b8c0a6c",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.21/BOX-DRIVE-2.74.21.apk",
+  "apkSizeBytes": 125319873,
+  "sha256": "54ac18be00fe9e5854aa2d18e3884a2dcb963beb6d23384d14c0c2e1fc5cc24e",
   "mandatory": false,
-  "releaseNotes": "Запуск радио из виджета одним нажатием. Бокс сразу выполняет распознанные команды без дополнительного подтверждения. Сохраняются ограничения автомобиля и настройки доступа. Скруглены кнопки и обложка виджета Яндекс Музыки. HORIZON временно скрыта, при обновлении используется CLASSIC. Устанавливайте на стоящем автомобиле."
+  "releaseNotes": "HORIZON снова доступна в выборе тем. Обновлены главный экран, климат, карта, плеер и прогноз погоды. Нажмите на температуру, чтобы открыть климат, или на шкалу, чтобы изменить температуру."
 }

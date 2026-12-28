@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 95,
-  "versionName": "2.74.19-horizon",
+  "versionCode": 96,
+  "versionName": "2.74.20",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.19-horizon/BOX-DRIVE-2.74.19-horizon.apk",
-  "apkSizeBytes": 123070249,
-  "sha256": "5fcb22ef2e87d39318e81b8ad23e6044b37582f15a64a10ddf231f3124d5cb61",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.20/BOX-DRIVE-2.74.20.apk",
+  "apkSizeBytes": 123070241,
+  "sha256": "7fa938898a294b5988bc7a4653c022f56fc0f10ea757000dfa1ee94f6b8c0a6c",
   "mandatory": false,
-  "releaseNotes": "Новая тема HORIZON с дневным, ночным и автоматическим режимами. Карта в перспективе, виниловый проигрыватель, управление климатом и меню автомобиля. CLASSIC остаётся по умолчанию. Выбор темы в настройках лаунчера → Оформление. Сборка проверена на эмуляторе Android 8.1. Работа на магнитоле требует проверки. Обновляйте на стоящем автомобиле."
+  "releaseNotes": "Запуск радио из виджета одним нажатием. Бокс сразу выполняет распознанные команды без дополнительного подтверждения. Сохраняются ограничения автомобиля и настройки доступа. Скруглены кнопки и обложка виджета Яндекс Музыки. HORIZON временно скрыта, при обновлении используется CLASSIC. Устанавливайте на стоящем автомобиле."
 }

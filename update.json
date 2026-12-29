@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 104,
-  "versionName": "2.74.28",
+  "versionCode": 107,
+  "versionName": "2.74.31",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.28/BOX-DRIVE-2.74.28.apk",
-  "apkSizeBytes": 125336257,
-  "sha256": "d83ac1f3072110efa10dae478b51a08d00a24be6b3bedc6a73359a2e19d6fb83",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.31/BOX-DRIVE-2.74.31.apk",
+  "apkSizeBytes": 125337549,
+  "sha256": "d1339f1b96274633bbba841e777ce0b77d3361ccc6753d997bd119e43e249dd4",
   "mandatory": false,
-  "releaseNotes": "В Classic и HORIZON поворотники на изображении автомобиля теперь мигают по нижнему и внешнему краям фар. При включении аварийной сигнализации светятся обе стороны. Отображение зависит от доступности сигналов автомобиля."
+  "releaseNotes": "Убрана кнопка списка запущенных приложений. В Classic увеличен виджет Яндекс Музыки и исправлено скругление обложки, кнопок и рекомендаций. Обновлены поиск на карте, клавиатура и очистка кеша. Исправлена индикация фар и аварийки. Для отдельных поворотников на f0512h требуется выданное через ADB разрешение READ_LOGS. Для обновления данных трека на некоторых магнитолах нужно включить службу «BOX DRIVE · Текущий трек» в специальных возможностях."
 }

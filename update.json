@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 102,
-  "versionName": "2.74.26",
+  "versionCode": 104,
+  "versionName": "2.74.28",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.26/BOX-DRIVE-2.74.26.apk",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.28/BOX-DRIVE-2.74.28.apk",
   "apkSizeBytes": 125336257,
-  "sha256": "5538eb0cc5233a6df8240b2024cdfaf0db3666b0b3a012802cc9495b4608254c",
+  "sha256": "d83ac1f3072110efa10dae478b51a08d00a24be6b3bedc6a73359a2e19d6fb83",
   "mandatory": false,
-  "releaseNotes": "Удержание Mute на руле ставит на паузу и возобновляет Яндекс Музыку, USB и Bluetooth. Для радио оно останавливает и снова запускает эфир выбранной станции. Короткое нажатие по-прежнему отключает звук. В HORIZON обновлены панели, погода и навигация. Свайп вверх по температуре открывает скорость вентилятора, вниз — направление обдува. Через 10 секунд возвращается температура. В обеих темах обновлён плеер Яндекс Музыки."
+  "releaseNotes": "В Classic и HORIZON поворотники на изображении автомобиля теперь мигают по нижнему и внешнему краям фар. При включении аварийной сигнализации светятся обе стороны. Отображение зависит от доступности сигналов автомобиля."
 }

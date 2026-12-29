@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 101,
-  "versionName": "2.74.25",
+  "versionCode": 102,
+  "versionName": "2.74.26",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.25/BOX-DRIVE-2.74.25.apk",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.26/BOX-DRIVE-2.74.26.apk",
   "apkSizeBytes": 125336257,
-  "sha256": "7e7cd5d6eeb9df72c9f35c1a4d3558f38bbc4d809a0d87f38a94b34e3467cde1",
+  "sha256": "5538eb0cc5233a6df8240b2024cdfaf0db3666b0b3a012802cc9495b4608254c",
   "mandatory": false,
-  "releaseNotes": "HORIZON. Новая нижняя панель с монохромной кнопкой Яндекс Музыки для перехода к «Моей волне». Возвращён выбор цвета карты. Добавлены плавная прокрутка температуры и циклическая лента всех радиостанций."
+  "releaseNotes": "Удержание Mute на руле ставит на паузу и возобновляет Яндекс Музыку, USB и Bluetooth. Для радио оно останавливает и снова запускает эфир выбранной станции. Короткое нажатие по-прежнему отключает звук. В HORIZON обновлены панели, погода и навигация. Свайп вверх по температуре открывает скорость вентилятора, вниз — направление обдува. Через 10 секунд возвращается температура. В обеих темах обновлён плеер Яндекс Музыки."
 }

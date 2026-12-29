@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 97,
-  "versionName": "2.74.21",
+  "versionCode": 100,
+  "versionName": "2.74.24",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.21/BOX-DRIVE-2.74.21.apk",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.24/BOX-DRIVE-2.74.24.apk",
   "apkSizeBytes": 125319873,
-  "sha256": "54ac18be00fe9e5854aa2d18e3884a2dcb963beb6d23384d14c0c2e1fc5cc24e",
+  "sha256": "8b2cf4b8cd886bdb09599cfbdc522ade47afe78f7c2841ecd15f27041012f1cf",
   "mandatory": false,
-  "releaseNotes": "HORIZON снова доступна в выборе тем. Обновлены главный экран, климат, карта, плеер и прогноз погоды. Нажмите на температуру, чтобы открыть климат, или на шкалу, чтобы изменить температуру."
+  "releaseNotes": "HORIZON. Увеличена машина, выделены заряд и запас хода. Карта всегда тёмная. Радио показывает семь станций с переключением свайпом и касанием. Обновлены плееры, управление радио с руля и регулятор температуры."
 }

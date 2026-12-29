@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "ru.box.drive",
-  "versionCode": 100,
-  "versionName": "2.74.24",
+  "versionCode": 101,
+  "versionName": "2.74.25",
   "minSdk": 27,
-  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.24/BOX-DRIVE-2.74.24.apk",
-  "apkSizeBytes": 125319873,
-  "sha256": "8b2cf4b8cd886bdb09599cfbdc522ade47afe78f7c2841ecd15f27041012f1cf",
+  "apkUrl": "https://github.com/provoda231092/BOX-Drive-Releases/releases/download/v2.74.25/BOX-DRIVE-2.74.25.apk",
+  "apkSizeBytes": 125336257,
+  "sha256": "7e7cd5d6eeb9df72c9f35c1a4d3558f38bbc4d809a0d87f38a94b34e3467cde1",
   "mandatory": false,
-  "releaseNotes": "HORIZON. Увеличена машина, выделены заряд и запас хода. Карта всегда тёмная. Радио показывает семь станций с переключением свайпом и касанием. Обновлены плееры, управление радио с руля и регулятор температуры."
+  "releaseNotes": "HORIZON. Новая нижняя панель с монохромной кнопкой Яндекс Музыки для перехода к «Моей волне». Возвращён выбор цвета карты. Добавлены плавная прокрутка температуры и циклическая лента всех радиостанций."
 }
